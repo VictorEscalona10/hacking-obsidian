@@ -48,3 +48,5 @@ Un IDOR es una falla de control de acceso que ocurre cuando un sistema muestra d
 - **Validación del lado del servidor:** Comprobar siempre que el usuario en sesión es el dueño legítimo del recurso
 - **Diseño seguro:** Usar identificadores únicos universales (UUID) que sean imposibles de adivinar en lugar de números secuenciales
 
+## Tecnicas de explotacion
+
