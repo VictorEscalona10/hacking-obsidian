@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01_Comandos_y_Herramientas/Hydra.md",
+                "file": "03_Writeups_Maquinas/Basic Pentesting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hydra"
+              "title": "Basic Pentesting"
             }
           }
         ]
@@ -192,6 +192,8 @@
   },
   "active": "2e332995406c603e",
   "lastOpenFiles": [
+    "03_Writeups_Maquinas/Cap machine.md",
+    "01_Comandos_y_Herramientas/Hydra.md",
     "06_Tecnologias/SMB.md",
     "03_Writeups_Maquinas/Bounty Hacker.md",
     "03_Writeups_Maquinas/cmweifsjmews.md",
@@ -216,8 +218,6 @@
     "05_Tecnicas/Escaladas de privilegios.md",
     "03_Writeups_Maquinas/Blog.md",
     "05_Tecnicas/Reverse Shell.md",
-    "03_Writeups_Maquinas/Pickle rick.md",
-    "03_Writeups_Maquinas/Dreaming.md",
     "Cursitos_BIGSCHOOL",
     "06_Tecnologias",
     "Recursos",
