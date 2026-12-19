@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03_Writeups_Maquinas/Management.md",
+                "file": "06_Tecnologias/SMB.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Management"
+              "title": "SMB"
             }
           }
         ]
@@ -192,6 +192,9 @@
   },
   "active": "2e332995406c603e",
   "lastOpenFiles": [
+    "03_Writeups_Maquinas/Bounty Hacker.md",
+    "03_Writeups_Maquinas/cmweifsjmews.md",
+    "03_Writeups_Maquinas/Management.md",
     "03_Writeups_Maquinas/Basic Pentesting.md",
     "2026-11-03.md",
     "01_Comandos_y_Herramientas/FFUF.md",
@@ -206,12 +209,9 @@
     "01_Comandos_y_Herramientas/git-dumper.md",
     "01_Comandos_y_Herramientas/curl - get.md",
     "03_Writeups_Maquinas/Overpass.md",
-    "03_Writeups_Maquinas/cmweifsjmews.md",
     "03_Writeups_Maquinas/Reactor.md",
-    "03_Writeups_Maquinas/Bounty Hacker.md",
     "03_Writeups_Maquinas/Room 404.md",
     "03_Writeups_Maquinas/Simple CTF.md",
-    "03_Writeups_Maquinas/Management.md",
     "05_Tecnicas/Escaladas de privilegios.md",
     "06_Tecnologias/SMB.md",
     "03_Writeups_Maquinas/Blog.md",
